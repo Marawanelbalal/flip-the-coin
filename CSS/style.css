@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.author-info {
+    font-size: 14px;
+    text-align: center;
+    background-color: #484c64;
+    font-weight: 600;
+}
+
+.author-info a {
+    text-decoration: none;
+
+}
+.main-page {
+    background-color: #484c64;
+}
+
+.btn-3d {
+  background: #3498db;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px #2c80b4;
+
+}
+
+.btn-3d:active {
+  box-shadow: 0 2px #2c80b4;
+  transform: translateY(4px);
+  transition: all 0.1s ease-in-out;
+}
+
+@keyframes coinFlip {
+  0%   { transform: rotateY(0deg)    translateY(0); }
+  50% { transform: rotateY(720deg) translateY(-100px);}
+  100% { transform: rotateY(1080deg) translateY(0); }
+}
+
+.flip-animation {
+  animation: coinFlip 1.5s ease-in-out forwards;
+}
